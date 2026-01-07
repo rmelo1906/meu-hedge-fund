@@ -1,0 +1,8 @@
+streamlit
+pandas
+yfinance
+fredapi
+plotly
+requests
+lxml
+openpyxl
